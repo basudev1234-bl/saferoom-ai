@@ -28,4 +28,4 @@ Originally designed to pair with an ESP32 microcontroller, DHT11 temperature/hum
   - Forecast status: **CRITICAL NOW (47.1°C >= 45.0°C)**
   - Early-warning lead time: **155.0 minutes** (first anomaly at `02:19:00`, first `45°C` breach at `04:54:00`)
 
-![SafeRoom AI Anomaly Report](saferoom_anomaly_report.png)
+
